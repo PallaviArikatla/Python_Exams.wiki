@@ -38,7 +38,7 @@ OUTPUT:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/4%20output.PNG)
 
-c)Discuss challenges faced while dealing with imbalanced datasheet.
+### c)Discuss challenges faced while dealing with imbalanced datasheet.
 
 ### Problems with imbalanced datasheet:
 1. The main problem while dealing with imbalanced dataset is that ML algorithms produce wrong results. This is because these algorithms shows bias towards the majority class.
