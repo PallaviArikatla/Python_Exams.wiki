@@ -2,7 +2,7 @@
 
 ### Question 1:
 
-a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest, ...) and report the performance.
+### a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest, ...) and report the performance.
 
 ### Procedure:
 1. Loaded the data using pandas library and created data frame.
@@ -15,7 +15,7 @@ a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest
 1. Applied KNN classification algorithm.
 1. Now calculated the score for the test data.
 
-b) Visualize the number of samples per class
+### b) Visualize the number of samples per class.
 
 ### Procedure:
 1. Used matplot library to visualize the required data.
@@ -27,36 +27,24 @@ c)
 
 ###**QUESTION 2:**
 
-a) Apply  K-means  on  the  data set, report K using elbow method.
-
+### a) Apply  K-means  on  the  data set, report K using elbow method.
 1. Import the necessary libraries from scikit library.
-
 1. create the data frame using the dataset
-
 1. To find null values in the columns use isnull() method.
-
 1. using input data and plot the graph with elbow method then found the number of clusters.
-
 1. Here we got 5 clusters.
-
 1. Using the below plot, we can infer that there optimized k value is 5.
 
 ****insert graph output
 
-b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches
-
+### b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches.
 ### Procedure:
-
 1. create KMeans Algorithm model.
-
 1. Now fit x data to into the model.
-
 1. Found prediction values passing x values.
-
 1. Calculate score actual and predicted.
 
-c) Visualize cluster result.
-
+### c) Visualize cluster result.
 1. Used matplot library and drawn a scatter plot for the clusters.
 
 
@@ -64,8 +52,8 @@ c) Visualize cluster result.
 
 ###**QUESTION 3:**
 
-a) Apply some Exploratory Data Analysis on the given data set to draw some insight from the data.
-b) Visualize the data and draw the model line
+### a) Apply some Exploratory Data Analysis on the given data set to draw some insight from the data.
+### b) Visualize the data and draw the model line.
 
 1. Imported the necessary libraries.
 1. Red the weather.csv dataset and create a dataframe.
@@ -78,45 +66,32 @@ b) Visualize the data and draw the model line
 1. Drawn plot for temperature vs Visibility and found outliers.
 1. Removed the outliers found from the above plot and drawn the new plot. 
 
-c) Evaluate the model and try to interpret the performance that you get
+### c) Evaluate the model and try to interpret the performance that you get.
 
 1. Import pandas, Numpy and also Train_test_spilt and Linear model from scikit library
-
-1. Get the numeric_features from the data frame
-
+1. Get the numeric_features from the data frame.
 1. Find the top five positive correlated values by taking temperature column
-
 1. To remove null values by using isnull() method
-
 1. Here we got all the Null values as zero.
-
 1. Now Handling the missing values using interpolate() method
-
-1. Split the data as train and test data using train_test_split
-
-1. Create the model for linear regression
-
-1. Trained the model with the train data
-
-1. Calculated R2 score and RMSE score
+1. Split the data as train and test data using train_test_split.
+1. Create the model for linear regression.
+1. Trained the model with the train data.
+1. Calculated R2 score and RMSE score.
 
 As the R2 score is 0.99, we can say that the model is very close to the fitted line.
 
 ### **QUESTION 4:**
-Use the given dataset and apply different classifications.
+### Use the given dataset and apply different classifications.
 
 ### Procedure:
 1. First import the necessary libraries.
 1. Red the spam.csv file as we cannot read it directly, we have to encode it.
 1. Now clean the text data by dropping the unnecessary columns.
-
 *******first screenshot*****
-
 1. Initialized the countvectorizer.
 1. Found out the shape of Text data of the given dataset.
-
 ************(5572, 8672) screenshot*************8
-
 1. Initialized the Tfidf transformer.
 1. Using Tfidf found out the each word idf_weight score(more used word means less score) of text column.
 ***********screenshot*********
@@ -128,16 +103,13 @@ Use the given dataset and apply different classifications.
 ************screenshot***************
 
 ### **QUESTION 5:**
-
-a)Pick any dataset online for theclassification problem which includes both numeric and non-numeric features and Perform exploratory data analysis.
+### a)Pick any dataset online for theclassification problem which includes both numeric and non-numeric features and Perform exploratory data analysis.
 
 ### Procedure:
 1. Import necessary libraries.
 1. we have picked train.csv dataset as it has both numeric and non-numeric features.
 1. Now using data_frame.info, printed all the columns
-
 ****first output printing screenshot
-
 1. Found out the unique features in Lotshape and also nulls using isnull() method.
 1. we observed that there are no nulls.
 ****nulls second output screenshot
@@ -148,10 +120,9 @@ a)Pick any dataset online for theclassification problem which includes both nume
 1. Drawn Scatterplot between MSZoning and saleprice.
 ****5th image
 1. Drawn Relplot between Roofstyle an saleprice.
-
 ****6th image
 
-b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better result.
+### b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better result.
 
 ### Procedure:
 1. Import all the necessary libraries from scikit library.
@@ -163,7 +134,6 @@ b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  o
 1. Found predictions using X_Test data.
 1. Evaluated the model by finding the accuracy score for the test data.
 1. Got the classification report for the test and predicated data.
-
 *********Naive bayes screenshot******888
 1. Now calculated the score using KNN algorithm
 ***********KNN Sreenshot*****
