@@ -1,60 +1,51 @@
-## **WORKFLOW:**
+### Project Exam 1
 
-### **QUESTION 1:**
+### Question 1:
 
-a) i) Firstly import all the necessary libraries from scikit library.
+a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest, ...) and report the performance.
 
-  ii)Applied KNN and Naive bayes classification to calculate the score.
+### Procedure:
+1. Loaded the data using pandas library and created data frame.
+1. As the target column is "class", sliced the dataset accordingly target column into y_train and all other columns into x_train.
+1. Split the data into test and train using train_test_spilt with the probability of test size 0.4 and with the random_state=0.
+1. Created GaussianNB() object to implement Naive Bayes algorithm.
+1. Found predictions using X_Test data.
+1. Evaluated the model by finding the accuracy score for the test data.
+1. Got the classification report for the test and predicated data.
+1. Applied KNN classification algorithm.
+1. Now calculated the score for the test data.
 
- iii)Now read creditcard.csv file using pandas.
+b) Visualize the number of samples per class
 
-  iv)As the target column is "class", sliced the dataset accordingly target column into y_train and all other columns into x_train.
+### Procedure:
+1. Used matplot library to visualize the required data.
+1. Found fraud and non fraud transactions from the data set.
+1.Drawn area plot to visualize the fraud and non fraud data.
 
-  v)Split the data into test and train using train_test_spilt with the probability of test size 0.4 and with the random_state=0
-
- vi)Created GaussianNB() object to implement Naive Bayes algorithm.
-
- vi) Found predictions using X_Test data.
-
- vii) Evaluated the model by finding the accuracy score for the test data.
-
-viii)Got the classification report for the test and predicated data.
-
-  ix)Applied KNN classification algorithm with default neighboursis 5.
-
-   x)Now calculate the score for the test data.
-
-b) i) For visualization, import the matplotlib library.
-
-  ii)Using area plot, the number of samples per class are plotted.
-
- iii)Observation is
 
 c)
 
 ###**QUESTION 2:**
 
-a)
+a) Apply  K-means  on  the  data set, report K using elbow method.
 
-i) Import the necessary libraries from scikit library.
+1. Import the necessary libraries from scikit library.
 
-ii)create the data frame using the dataset
+1. create the data frame using the dataset
 
-iii)To find null values in the columns use isnull() method.
+1. To find null values in the columns use isnull() method.
 
-iv)using input data and plot the graph with elbow method then find the number of clusters.
+1. using input data and plot the graph with elbow method then found the number of clusters.
 
-v) Here we got 3 clusters.
+1. Here we got 5 clusters.
 
-vi)Now print the WCSS output
-
-vii)Using the below plot, we can infer that there are 3 clusters.
+1. Using the below plot, we can infer that there optimized k value is 5.
 
 ****insert graph output
 
-b)
+b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches
 
-Calculate the silhouette score for the above clustering
+### Procedure:
 
 i)create KMeans Algorithm model.
 
