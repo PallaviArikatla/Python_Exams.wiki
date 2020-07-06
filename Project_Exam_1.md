@@ -2,7 +2,8 @@
 
 ## INTRODUCTION:
 
-## OBJECTIVE: To implement different algorithms learnt so far
+## OBJECTIVE: 
+To implement different algorithms learnt so far
 
 
 ### Question 1:
