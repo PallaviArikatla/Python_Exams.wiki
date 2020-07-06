@@ -47,22 +47,29 @@ OUTPUT:
 c)Discuss challenges faced while dealing with imbalanced datasheet.
 
 ### Problems with imbalanced datasheet:
+
 1. The main problem while dealing with imbalanced dataset is that ML algorithms produce wrong results. This is because these algorithms shows bias towards the majority class.
 1. ML algorithms won't consider minority class since they are very less in dataset.
 1. Consider we have 1% minority class and 99% majority class data then ML algorithms treats all of them belongs to majority class.
 
 ### Handling imbalanced datasheet:
+
 There are mainly two methods to handle this problem,
 1. Oversampling: This method removes the imbalance in the datasheet by creating new minority class instances.
 
 We have 4 types of methods in Over sampling
+
 i. Random oversampling: 
 This method adds the minority class instances radomly by replicating the existing minority class instances.It results in over fitting.
+
 ii. Cluster oversampling:
+
 In this method, KMeans algorithm will be applied to find the cluster. After that each cluster will be designed to have equal number of instances.
 We will have over fitting in this method too.
+
 iii. Synthetic oversampling: In this method, a small portion of minority class will be selected and this subsets are created to balance the data.
 This will eliminate over fitting.
+
 iv. Modified Synthetic Oversampling:  This is same as synthetic oversampling but inherits distribution of the minority classes.
 
 1. Under sampling:
