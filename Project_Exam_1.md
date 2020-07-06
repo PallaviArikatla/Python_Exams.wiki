@@ -15,6 +15,14 @@
 1. Applied KNN classification algorithm.
 1. Now calculated the score for the test data.
 
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/1%20KNN%20code.PNG)
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/2%20output.PNG)
+
 ### b) Visualize the number of samples per class.
 
 ### Procedure:
@@ -22,10 +30,17 @@
 1. Found fraud and non fraud transactions from the data set.
 1.Drawn area plot to visualize the fraud and non fraud data.
 
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/3%20visualization.PNG)
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/4%20output.PNG)
 
 c)
 
-###**QUESTION 2:**
+### QUESTION 2:
 
 ### a) Apply  K-means  on  the  data set, report K using elbow method.
 1. Import the necessary libraries from scikit library.
@@ -35,7 +50,13 @@ c)
 1. Here we got 5 clusters.
 1. Using the below plot, we can infer that there optimized k value is 5.
 
-****insert graph output
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/3%20elbow%20method%20code.PNG)
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/4%20elbow%20method%20output.PNG)
 
 ### b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches.
 ### Procedure:
@@ -44,15 +65,41 @@ c)
 1. Found prediction values passing x values.
 1. Calculate score actual and predicted.
 
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/5%20silhouetee%20score%20code.PNG)
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/6%20silhouette%20score.PNG)
+
 ### c) Visualize cluster result.
 1. Used matplot library and drawn a scatter plot for the clusters.
 
+CODE:
 
-**** last scatter plot image 
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/7%20visualization%20code.PNG)
 
-###**QUESTION 3:**
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/8%20visualized%20output.PNG)
+
+### QUESTION 3:
 
 ### a) Apply some Exploratory Data Analysis on the given data set to draw some insight from the data.
+
+* Eliminate unnecessary columns:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/1%20remove%20unnecessary%20columns.PNG)
+
+* Eliminate duplicate columns:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/2%20drop%20duplicate%20columns.PNG)
+
+* Remove null values:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/3%20remove%20null%20values.PNG)
+
 ### b) Visualize the data and draw the model line.
 
 1. Imported the necessary libraries.
@@ -64,7 +111,15 @@ c)
 1. Now drawn a scatter plot for Temperature vs Windspeed and found the outliers.
 1. Removed the outliers found from the above plot and drawn the new scatter plot.
 1. Drawn plot for temperature vs Visibility and found outliers.
-1. Removed the outliers found from the above plot and drawn the new plot. 
+1. Removed the outliers found from the above plot and drawn the new plot.
+
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/5%20visualization%20code.PNG) 
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/5%20visualization%20output.PNG)
 
 ### c) Evaluate the model and try to interpret the performance that you get.
 
@@ -79,6 +134,14 @@ c)
 1. Trained the model with the train data.
 1. Calculated R2 score and RMSE score.
 
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/7%20interpretation%20code.PNG)
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/7%20output.PNG)
+
 As the R2 score is 0.99, we can say that the model is very close to the fitted line.
 
 ### **QUESTION 4:**
@@ -86,21 +149,36 @@ As the R2 score is 0.99, we can say that the model is very close to the fitted l
 
 ### Procedure:
 1. First import the necessary libraries.
-1. Red the spam.csv file as we cannot read it directly, we have to encode it.
+1. Read the spam.csv file as we cannot read it directly, we have to encode it.
 1. Now clean the text data by dropping the unnecessary columns.
-*******first screenshot*****
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/1%20drop%20data.PNG)
+
 1. Initialized the countvectorizer.
 1. Found out the shape of Text data of the given dataset.
-************(5572, 8672) screenshot*************8
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/2%20count%20vectorizer.PNG)
+
 1. Initialized the Tfidf transformer.
 1. Using Tfidf found out the each word idf_weight score(more used word means less score) of text column.
-***********screenshot*********
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/4%20word%20frequency%20score.PNG)
+
 1. Now loop throw each text data column for 3 rows and found tfidf score.
-**************screenshot************
+
+CODE:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/5%20tidft.PNG)
+
+OUTPUT:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/6%20tidft%20output.PNG)
+
 1. Applied CountVectorizer,TfidfTransformer and MultinomialNB.
 1. Trained the model and found prediction.
 1. Got classification report using prediction and test data.
-************screenshot***************
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/7%20pipeline.PNG)
 
 ### **QUESTION 5:**
 ### a)Pick any dataset online for theclassification problem which includes both numeric and non-numeric features and Perform exploratory data analysis.
@@ -109,18 +187,29 @@ As the R2 score is 0.99, we can say that the model is very close to the fitted l
 1. Import necessary libraries.
 1. we have picked train.csv dataset as it has both numeric and non-numeric features.
 1. Now using data_frame.info, printed all the columns
-****first output printing screenshot
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/1%20read%20data.PNG)
+
 1. Found out the unique features in Lotshape and also nulls using isnull() method.
 1. we observed that there are no nulls.
-****nulls second output screenshot
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/2%20unique%20qt.PNG)
+
 1. plotting the frequency of features in Lotshape
-*** 3 output screensot
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/3%20lotshape%20matplot%20output.PNG)
+
 1. Drawn Swarmplot between Lotshape and frequency.
-**** 4th image
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/4%20swarmplot.PNG)
+
 1. Drawn Scatterplot between MSZoning and saleprice.
-****5th image
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/5%20scatter%20plot.PNG)
+
 1. Drawn Relplot between Roofstyle an saleprice.
-****6th image
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/6%20relplot.PNG)
 
 ### b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better result.
 
@@ -134,9 +223,21 @@ As the R2 score is 0.99, we can say that the model is very close to the fitted l
 1. Found predictions using X_Test data.
 1. Evaluated the model by finding the accuracy score for the test data.
 1. Got the classification report for the test and predicated data.
-*********Naive bayes screenshot******888
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/7%20Naive%20bayes.PNG)
+
 1. Now calculated the score using KNN algorithm
-***********KNN Sreenshot*****
-1. Calculated the score also using SVM linear model for linear kernel rdf kernel.
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/7%20KNN.PNG)
+
+1. Calculated the score also using SVM linear model for inear kernel rdf kernel.
+
+Linear:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/8%20SVM%20linear.PNG)
+
+Non-Linear:
+
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/8%20SVM%20non_linear.PNG)
+
 1. We found there is very slight difference after evaluating SVM for linear and rdf kernel.
-************Last screenshot*****
