@@ -3,125 +3,153 @@
 ## OBJECTIVE: 
 To implement different algorithms learnt so far
 
-### Question 1:
 
-### a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest, ...) and report the performance.
+## **WORKFLOW:**
 
-### Procedure:
-1. Loaded the data using pandas library and created data frame.
-1. As the target column is "class", sliced the dataset accordingly target column into y_train and all other columns into x_train.
-1. Split the data into test and train using train_test_spilt with the probability of test size 0.4 and with the random_state=0.
-1. Created GaussianNB() object to implement Naive Bayes algorithm.
-1. Found predictions using X_Test data.
-1. Evaluated the model by finding the accuracy score for the test data.
-1. Got the classification report for the test and predicated data.
-1. Applied KNN classification algorithm.
-1. Now calculated the score for the test data.
+### **Question 1:**
 
-CODE:
+### **a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest, ...) and report the performance.**
+
+i) Loaded the data using pandas library and created data frame.
+
+ii) As the target column is "class", sliced the dataset accordingly target column into y_train and all other columns into x_train.
+
+iii) Split the data into test and train using train_test_spilt with the probability of test size 0.4 and with the random_state=0.
+
+iv) Created GaussianNB() object to implement Naive Bayes algorithm.
+
+v) Found predictions using X_Test data.
+
+vi) Evaluated the model by finding the accuracy score for the test data.
+
+vii) Got the classification report for the test and predicated data.
+
+viii) Applied KNN classification algorithm.
+
+ix) Now calculated the score for the test data.
+
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/1%20KNN%20code.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/2%20output.PNG)
 
-### b) Visualize the number of samples per class.
+### **b) Visualize the number of samples per class.**
 
-### Procedure:
-1. Used matplot library to visualize the required data.
-1. Found fraud and non fraud transactions from the data set.
-1.Drawn area plot to visualize the fraud and non fraud data.
+i) Used matplot library to visualize the required data.
 
-CODE:
+ii) Found fraud and non fraud transactions from the data set.
+
+iii) Drawn area plot to visualize the fraud and non fraud data.
+
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/3%20visualization.PNG)
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/no_of_samples.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/4%20output.PNG)
 
-**c)Discuss challenges faced while dealing with imbalanced datasheet.**
+### **c)Discuss challenges faced while dealing with imbalanced datasheet.**
 
-### Problems with imbalanced datasheet:
+### **Problems with imbalanced datasheet:**
 
-1. The main problem while dealing with imbalanced dataset is that ML algorithms produce wrong results. This is because these algorithms shows bias towards the majority class.
-1. ML algorithms won't consider minority class since they are very less in dataset.
-1. Consider we have 1% minority class and 99% majority class data then ML algorithms treats all of them belongs to majority class.
+i) The main problem while dealing with imbalanced dataset is that ML algorithms produce wrong results. This is because these algorithms shows bias towards the majority class.
+
+ii) ML algorithms won't consider minority class since they are very less in dataset.
+
+iii) Consider we have 1% minority class and 99% majority class data then ML algorithms treats all of them belongs to majority class.
 
 ### Handling imbalanced datasheet:
 
 There are mainly two methods to handle this problem,
-1. Oversampling: This method removes the imbalance in the datasheet by creating new minority class instances.
+
+1) Oversampling: This method removes the imbalance in the datasheet by creating new minority class instances.
 
 We have 4 types of methods in Over sampling
 
-i. Random oversampling: 
+i) Random oversampling: 
+
 This method adds the minority class instances radomly by replicating the existing minority class instances.It results in over fitting.
 
-ii. Cluster oversampling:
+ii) Cluster oversampling:
 
 In this method, KMeans algorithm will be applied to find the cluster. After that each cluster will be designed to have equal number of instances.
+
 We will have over fitting in this method too.
 
-iii. Synthetic oversampling: In this method, a small portion of minority class will be selected and this subsets are created to balance the data.
+iii) Synthetic oversampling: In this method, a small portion of minority class will be selected and this subsets are created to balance the data.
 This will eliminate over fitting.
 
-iv. Modified Synthetic Oversampling:  This is same as synthetic oversampling but inherits distribution of the minority classes.
+iv) Modified Synthetic Oversampling:  This is same as synthetic oversampling but inherits distribution of the minority classes.
 
-1. Under sampling:
+2) Under sampling:
+
 In this method, the imbalance will be reduced by concentrating on the majority class. To do this we have a method "Random undersampling"
+
 In Random undersampling, existing majority classes will be eliminated randomly. This method is not safe because it even eliminates the useful data.
 
-### QUESTION 2:
+### **QUESTION 2:**
 
-### a) Apply  K-means  on  the  data set, report K using elbow method.
-1. Import the necessary libraries from scikit library.
-1. create the data frame using the dataset
-1. To find null values in the columns use isnull() method.
-1. using input data and plot the graph with elbow method then found the number of clusters.
-1. Here we got 5 clusters.
-1. Using the below plot, we can infer that there optimized k value is 5.
+### **a) Apply  K-means  on  the  data set, report K using elbow method.**
 
-CODE:
+i) Import the necessary libraries from scikit library.
+
+ii) create the data frame using the dataset.
+
+iii) To find null values in the columns use isnull() method.
+
+iv) using input data and plot the graph with elbow method then found the number of clusters.
+
+v) Here we got 5 clusters.
+
+vi) Using the below plot, we can infer that there optimized k value is 5.
+
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/3%20elbow%20method%20code.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/4%20elbow%20method%20output.PNG)
 
-### b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches.
+### **b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches.**
 
-1. create KMeans Algorithm model.
-1. Now fit x data to into the model.
-1. Found prediction values passing x values.
-1. Calculate score actual and predicted.
+i) create KMeans Algorithm model.
 
-CODE:
+ii)Now fit x data to into the model.
+
+iii)Found prediction values passing x values.
+
+iv) Calculate score actual and predicted.
+
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/5%20silhouetee%20score%20code.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/6%20silhouette%20score.PNG)
 
-### c) Visualize cluster result.
+### **c) Visualize cluster result.**
+
 1. Used matplot library and drawn a scatter plot for the clusters.
 
-CODE:
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/7%20visualization%20code.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/8%20visualized%20output.PNG)
 
-### QUESTION 3:
+###** QUESTION 3:**
 
-### a) Apply some Exploratory Data Analysis on the given data set to draw some insight from the data.
+### **a) Apply some Exploratory Data Analysis on the given data set to draw some insight from the data.**
 
 * Eliminate unnecessary columns:
 
@@ -135,45 +163,63 @@ OUTPUT:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/3%20remove%20null%20values.PNG)
 
-### b) Visualize the data and draw the model line.
+### **b) Visualize the data and draw the model line.**
 
-1. Imported the necessary libraries.
-1. Red the weather.csv dataset and create a dataframe.
-1. Remove the unnecessary columns from the dataframe using drop.
-1. Now drop the duplicate columns.
-1. Removed the Null values using the isnull() method.
-1. using seaborn library, visualized the temperature varaince and humidity variance.
-1. Now drawn a scatter plot for Temperature vs Windspeed and found the outliers.
-1. Removed the outliers found from the above plot and drawn the new scatter plot.
-1. Drawn plot for temperature vs Visibility and found outliers.
-1. Removed the outliers found from the above plot and drawn the new plot.
+i) Imported the necessary libraries.
 
-CODE:
+ii) Red the weather.csv dataset and create a dataframe.
+
+iii) Remove the unnecessary columns from the dataframe using drop.
+
+iv) Now drop the duplicate columns.
+
+v) Removed the Null values using the isnull() method.
+
+vi) using seaborn library, visualized the temperature varaince and humidity variance.
+
+vii) Now drawn a scatter plot for Temperature vs Windspeed and found the outliers.
+
+viii) Removed the outliers found from the above plot and drawn the new scatter plot.
+
+ix) Drawn plot for temperature vs Visibility and found outliers.
+
+x) Removed the outliers found from the above plot and drawn the new plot.
+
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/5%20visualization%20code.PNG) 
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/5%20visualization%20output.PNG)
 
-### c) Evaluate the model and try to interpret the performance that you get.
+### **c) Evaluate the model and try to interpret the performance that you get.**
 
-1. Import pandas, Numpy and also Train_test_spilt and Linear model from scikit library
-1. Get the numeric_features from the data frame.
-1. Find the top five positive correlated values by taking temperature column
-1. To remove null values by using isnull() method
-1. Here we got all the Null values as zero.
-1. Now Handling the missing values using interpolate() method
-1. Split the data as train and test data using train_test_split.
-1. Create the model for linear regression.
-1. Trained the model with the train data.
-1. Calculated R2 score and RMSE score.
+i)Import pandas, Numpy and also Train_test_spilt and Linear model from scikit library.
 
-CODE:
+ii) Get the numeric_features from the data frame.
+
+iii)Find the top five positive correlated values by taking temperature column.
+
+iv) To remove null values by using isnull() method.
+
+v) Here we got all the Null values as zero.
+
+vi) Now Handling the missing values using interpolate() method.
+
+vii) Split the data as train and test data using train_test_split.
+
+viii) Create the model for linear regression.
+
+ix) Trained the model with the train data.
+
+x) Calculated R2 score and RMSE score.
+
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/7%20interpretation%20code.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%203/7%20output.PNG)
 
@@ -181,73 +227,81 @@ As the R2 score is 0.99, we can say that the model is very close to the fitted l
 
 ### **QUESTION 4:**
 
-### Use the given dataset and apply different classifications.
+### **Use the given dataset and apply different classifications.**
 
 i) First import the necessary libraries.
 
 ii) Read the spam.csv file as we cannot read it directly, we have to encode it.
-1. Now clean the text data by dropping the unnecessary columns.
+
+iii) Now clean the text data by dropping the unnecessary columns.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/1%20drop%20data.PNG)
 
-1. Initialized the countvectorizer.
-1. Found out the shape of Text data of the given dataset.
+iv) Initialized the countvectorizer.
+
+v) Found out the shape of Text data of the given dataset.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/2%20count%20vectorizer.PNG)
 
-1. Initialized the Tfidf transformer.
-1. Using Tfidf found out the each word idf_weight score(more used word means less score) of text column.
+vi) Initialized the Tfidf transformer.
+
+vii) Using Tfidf found out the each word idf_weight score(more used word means less score) of text column.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/4%20word%20frequency%20score.PNG)
 
-1. Now loop throw each text data column for 3 rows and found tfidf score.
+viii) Now loop throw each text data column for 3 rows and found tfidf score.
 
-CODE:
+**CODE:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/5%20tidft.PNG)
 
-OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/6%20tidft%20output.PNG)
 
-1. Applied CountVectorizer,TfidfTransformer and MultinomialNB.
-1. Trained the model and found prediction.
-1. Got classification report using prediction and test data.
+ix) Applied CountVectorizer,TfidfTransformer and MultinomialNB.
+
+x) Trained the model and found prediction.
+
+xi) Got classification report using prediction and test data.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/7%20pipeline.PNG)
 
 ### **QUESTION 5:**
-### a)Pick any dataset online for theclassification problem which includes both numeric and non-numeric features and Perform exploratory data analysis.
 
-### Procedure:
-1. Import necessary libraries.
-1. we have picked train.csv dataset as it has both numeric and non-numeric features.
-1. Now using data_frame.info, printed all the columns
+### **a)Pick any dataset online for theclassification problem which includes both numeric and non-numeric features and Perform exploratory data analysis.**
+
+i) Import necessary libraries.
+
+ii) we have picked train.csv dataset as it has both numeric and non-numeric features.
+
+iii) Now using data_frame.info, printed all the columns
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/1%20read%20data.PNG)
 
-1. Found out the unique features in Lotshape and also nulls using isnull() method.
-1. we observed that there are no nulls.
+iv) Found out the unique features in Lotshape and also nulls using isnull() method.
+
+v) we observed that there are no nulls.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/2%20unique%20qt.PNG)
 
-1. plotting the frequency of features in Lotshape
+vi) plotting the frequency of features in Lotshape
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/3%20lotshape%20matplot%20output.PNG)
 
-1. Drawn Swarmplot between Lotshape and frequency.
+vii) Drawn Swarmplot between Lotshape and frequency.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/4%20swarmplot.PNG)
 
-1. Drawn Scatterplot between MSZoning and saleprice.
+viii) Drawn Scatterplot between MSZoning and saleprice.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/5%20scatter%20plot.PNG)
 
-1. Drawn Relplot between Roofstyle an saleprice.
+ix) Drawn Relplot between Roofstyle an saleprice.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/6%20relplot.PNG)
 
-### b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better results:
+### **b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better results:**
 
   i) Import all the necessary libraries from scikit library.
 
@@ -275,11 +329,11 @@ x) Now calculated the score using KNN algorithm.
 
 xi) Calculated the score also using SVM linear model for inear kernel rdf kernel.
 
-Linear:
+**Linear:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/8%20SVM%20linear.PNG)
 
-Non-Linear:
+**Non-Linear:**
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/8%20SVM%20non_linear.PNG)
 
