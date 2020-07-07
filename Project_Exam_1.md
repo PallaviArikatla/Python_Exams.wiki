@@ -1,7 +1,7 @@
 ## INTRODUCTION:
 Primary moto of this project is to implement Deep Learning algorithms in Python. This project majorly uses KNN, Naïve bayes, SVM and elbow methods.
  
-**Software Required:** 
+## **Software Required:** 
 
 • Jupyter notebook (with installed plotting libraries)
 
