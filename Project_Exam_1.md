@@ -398,9 +398,9 @@ ii)We also found that SVM with linear gives better performance.
 ## **CONCLUSION:**
 This project helped us learning and implementing different algorithms.
 
+## Video reference: 
 
-
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7a6e6506-6d88-478b-9d48-abf0017043f9
 
 
 
