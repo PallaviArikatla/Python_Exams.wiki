@@ -1,5 +1,3 @@
-# Project_Based_Exam-1
-
 ## INTRODUCTION:
 
 ## OBJECTIVE: 
@@ -44,7 +42,7 @@ OUTPUT:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/4%20output.PNG)
 
-c)Discuss challenges faced while dealing with imbalanced datasheet.
+**c)Discuss challenges faced while dealing with imbalanced datasheet.**
 
 ### Problems with imbalanced datasheet:
 
