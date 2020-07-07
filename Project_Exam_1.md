@@ -1,7 +1,7 @@
 ## INTRODUCTION:
 Primary moto of this project is to implement Deep Learning algorithms in Python. This project majorly uses KNN, Naïve bayes, SVM and elbow methods.
  
-## **Software Required:** 
+## **SOFTWARE REQUIRED:** 
 
 • Jupyter notebook (with installed plotting libraries)
 
@@ -396,7 +396,8 @@ ii)Found the accuarcy score for three classifications using pipeline.
 ii)We also found that SVM with linear gives better performance.
 
 ## **CONCLUSION:**
-This project helped us learning and implementing different algorithms.
+
+This project helped us learning and implementing different classification algorithms. We have analysed all the algorithms by calculating accuracy score and successfully implemented all algorithms.
 
 ## Video reference: 
 
