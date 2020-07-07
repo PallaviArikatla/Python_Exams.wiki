@@ -11,6 +11,15 @@ Primary moto of this project is to implement Deep Learning algorithms in Python.
 ## OBJECTIVE: 
 To implement different algorithms and models learnt in Python Deep Learning so far. And to identify better model by calculating score and model efficiencies.
 
+## METHODS:
+
+Different algorithms and methods used:
+* KNN – K nearest neighbors is a modest algorithm that aids in categorizing cases based on resemblance.
+* Naïve bayes – Classification of two or multiple classes with the help of bayes theorem.
+* SVM – Support Vector Machines are usually used for classification, regression and detection and removal of outliers.
+* Elbow method – It helps running Kmeans clustering and used to determine number of clusters in the given dataset.
+* NLTK - Count_vectorizer and tfidf
+
 ## **WORKFLOW:**
 
 ### **Question 1:**
