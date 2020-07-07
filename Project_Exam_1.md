@@ -1,8 +1,15 @@
 ## INTRODUCTION:
+Primary moto of this project is to implement Deep Learning algorithms in Python. This project majorly uses KNN, Naïve bayes, SVM and elbow methods.
+ 
+**Software Required:** 
+
+• Jupyter notebook (with installed plotting libraries)
+
+• Python 3.
+
 
 ## OBJECTIVE: 
-To implement different algorithms learnt so far
-
+To implement different algorithms and models learnt in Python Deep Learning so far. And to identify better model by calculating score and model efficiencies.
 
 ## **WORKFLOW:**
 
@@ -339,7 +346,18 @@ xi) Calculated the score also using SVM linear model for inear kernel rdf kernel
 
 xii) We found there is very slight difference after evaluating SVM for linear and rdf kernel.
 
-**## EVALUATION AND DISCUSSION:**
+## **DATASETS:**
+ Link for datasets: https://drive.google.com/drive/u/0/folders/1IRP9UlclTDTCKO1XD6gKb78ZNJBFCLAR
+
+## **PARAMETERS:**
+Target elements in individual questions are our considered parameters.
+* Question 1: class
+* Question 2: In this we have done clustering
+* Question 3: temperature
+* Question 4: We considered class and text features
+* Question 5: saleprice
+
+## **EVALUATION AND DISCUSSION:**
 
 **Question 1:**
 
@@ -378,6 +396,7 @@ ii)Found the accuarcy score for three classifications using pipeline.
 ii)We also found that SVM with linear gives better performance.
 
 ## **CONCLUSION:**
+This project helped us learning and implementing different algorithms.
 
 
 
