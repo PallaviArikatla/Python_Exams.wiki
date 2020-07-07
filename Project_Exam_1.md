@@ -3,7 +3,6 @@
 ## OBJECTIVE: 
 To implement different algorithms learnt so far
 
-
 ### Question 1:
 
 ### a)Apply Any classification of your choice (KNN, Naïve Bayes, SVM, Random Forest, ...) and report the performance.
@@ -95,7 +94,7 @@ OUTPUT:
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/4%20elbow%20method%20output.PNG)
 
 ### b)Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches.
-### Procedure:
+
 1. create KMeans Algorithm model.
 1. Now fit x data to into the model.
 1. Found prediction values passing x values.
@@ -181,11 +180,12 @@ OUTPUT:
 As the R2 score is 0.99, we can say that the model is very close to the fitted line.
 
 ### **QUESTION 4:**
+
 ### Use the given dataset and apply different classifications.
 
-### Procedure:
-1. First import the necessary libraries.
-1. Read the spam.csv file as we cannot read it directly, we have to encode it.
+i) First import the necessary libraries.
+
+ii) Read the spam.csv file as we cannot read it directly, we have to encode it.
 1. Now clean the text data by dropping the unnecessary columns.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%204/1%20drop%20data.PNG)
@@ -247,26 +247,33 @@ OUTPUT:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/6%20relplot.PNG)
 
-### b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better result.
+### b)Apply  the  three  classification  algorithms  Naïve Bayes,  SVM  and  KNN  on  the chosen data set and report which classifier gives better results:
 
-### Procedure:
-1. Import all the necessary libraries from scikit library.
-1. now check for any Null values and remove them.
-1. Slicing the dataframe with all the columns except target column i.e, saleprice in X and saleprice in y.
-1. Spilt the dataset using train_test_split into train and test.
-1. Now calculating score using Naive bayes classification algorithm.
-1. Created GaussianNB() object to implement Naive Bayes algorithm.
-1. Found predictions using X_Test data.
-1. Evaluated the model by finding the accuracy score for the test data.
-1. Got the classification report for the test and predicated data.
+  i) Import all the necessary libraries from scikit library.
+
+ ii) Now check for any Null values and remove them.
+
+iii) Slicing the dataframe with all the columns except target column i.e, saleprice in X and saleprice in y.
+
+ iv) Spilt the dataset using train_test_split into train and test.
+
+  v) Now calculating score using Naive bayes classification algorithm.
+
+ vi) Created GaussianNB() object to implement Naive Bayes algorithm.
+
+vii) Found predictions using X_Test data.
+
+viii) Evaluated the model by finding the accuracy score for the test data.
+
+ix) Got the classification report for the test and predicated data.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/7%20Naive%20bayes.PNG)
 
-1. Now calculated the score using KNN algorithm
+x) Now calculated the score using KNN algorithm.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/7%20KNN.PNG)
 
-1. Calculated the score also using SVM linear model for inear kernel rdf kernel.
+xi) Calculated the score also using SVM linear model for inear kernel rdf kernel.
 
 Linear:
 
@@ -276,4 +283,51 @@ Non-Linear:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%205/8%20SVM%20non_linear.PNG)
 
-1. We found there is very slight difference after evaluating SVM for linear and rdf kernel.
+xii) We found there is very slight difference after evaluating SVM for linear and rdf kernel.
+
+**## EVALUATION AND DISCUSSION:**
+
+**Question 1:**
+
+  i)we have used both naive baes and KNN classification  algorithms.
+
+ ii)The accuracy score using naive baes algorithm is 99.320 and the score with KNN is 99.83
+
+iii)We have also inferred that there are 2 classes 0 and 1 and displayed samples in both the classes.
+
+**Question 2:**
+
+ i)Using elbow method, we infered that the optimized K value is 5. 
+
+ii)The silhoutte score is 0.55, from this we can say that the model is good.
+
+iii)Through the visualization also we can see that there are 5 clusters  
+
+**Question 3:**
+ 
+ i)We have plotted different columns like temperature and humidity and we found that there are variations.
+ 
+ ii)we found the top 5 correlated values.
+
+iii)From R2 square=0.99 which almost equals to 1, we inferred that model is very close to the fit line.
+
+**Question 4:**
+
+ i)Using count Vectorizer, we analysed the shape of the word_count.
+
+ii)Found the accuarcy score for three classifications using pipeline.
+
+**Question 5:**
+
+ i)We have applied three classification algorithms and infered that Naive bayes classifier better result.
+
+ii)We also found that SVM with linear gives better performance.
+
+## **CONCLUSION:**
+
+
+
+
+
+
+
