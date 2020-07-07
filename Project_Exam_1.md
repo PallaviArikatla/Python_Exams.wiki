@@ -147,7 +147,7 @@ iv) Calculate score actual and predicted.
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%202/8%20visualized%20output.PNG)
 
-###** QUESTION 3:**
+### **QUESTION 3:**
 
 ### **a) Apply some Exploratory Data Analysis on the given data set to draw some insight from the data.**
 
