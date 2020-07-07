@@ -38,6 +38,8 @@ CODE:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/3%20visualization.PNG)
 
+![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/no_of_samples.PNG)
+
 OUTPUT:
 
 ![](https://github.com/PallaviArikatla/Python_Exams/blob/master/Documentation/question%201/4%20output.PNG)
